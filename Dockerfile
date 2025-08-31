@@ -15,7 +15,5 @@ RUN apk add --no-cache tzdata
 
 COPY --from=builder /go/bin/app /go/bin/app
 
-WORKDIR /data
-
 ENTRYPOINT ["/go/bin/app"]
 EXPOSE 8080
